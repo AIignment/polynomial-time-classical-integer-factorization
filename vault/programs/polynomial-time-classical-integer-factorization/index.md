@@ -25,7 +25,7 @@ Determine whether there is a deterministic classical algorithm that, on input a 
 
 ## Steps
 
-- [[programs/polynomial-time-classical-integer-factorization/pm-017-formalize|Formalize Polynomial-time classical integer factorization in Lean 4]] `verified` · w20
+- [[programs/polynomial-time-classical-integer-factorization/pm-017-formalize|Formalize Polynomial-time classical integer factorization in Lean 4]] `open` · w20
 - [[programs/polynomial-time-classical-integer-factorization/pm-017-frontier|Map barriers, subcases & attack frontier for Polynomial-time classical integer factorization]] `verified` · w30
 
 <!-- agihome:end -->

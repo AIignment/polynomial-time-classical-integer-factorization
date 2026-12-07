@@ -4,7 +4,7 @@ type: step
 program: "polynomial-time-classical-integer-factorization"
 title: "Formalize Polynomial-time classical integer factorization in Lean 4"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/polynomial-time-classical-integer-factorization
 tags:
   - agihome/step
   - agihome/program/polynomial-time-classical-integer-factorization
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Formalize Polynomial-time classical integer factorization in Lean 4
 
-Program: [[programs/polynomial-time-classical-integer-factorization/index|Polynomial-time classical integer factorization]] · Status: `verified` · Kind: `think` · Weight: 20
+Program: [[programs/polynomial-time-classical-integer-factorization/index|Polynomial-time classical integer factorization]] · Status: `open` · Kind: `think` · Weight: 20
 
 ## Statement
 
